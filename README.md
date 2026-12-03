@@ -3,13 +3,13 @@
 > Desarrollador Fullstack Junior | Backend, APIs & Arquitectura Limpia
 
 ## 👨‍💻 Quién soy
-Soy estudiante de desarrollo de sistemas informáticos y un apasionado por resolver problemas mediante código estructurado. En los equipos asumo el rol orientado a la lógica y la arquitectura: me enfoco en que el engranaje interno de las aplicaciones sea eficiente, seguro y escalable. Actualmente busco mi primera oportunidad como desarrollador.
+Soy estudiante de desarrollo de sistemas informáticos y un apasionado por resolver problemas mediante código estructurado. En los equipos asumo el rol orientado a la lógica y la arquitectura: me enfoco en que el engranaje interno de las aplicaciones sea eficiente, seguro y escalable. Actualmente hago prácticas de desarrollo de software en la **Electrificadora de Santander (ESSA)** (desde septiembre de 2026) y trabajo como freelance en **FullService · Campuslands** (desde marzo de 2026). Estoy abierto a nuevas oportunidades como desarrollador fullstack.
 
 ## 🚀 En qué he trabajado
-* **Monitor de workflows n8n** (equipo de 6): backend Node/Express y frontend Vue. Sesiones con revocación, registro con aprobación y estado "Resuelto" de alertas, con pruebas en Vitest y documentación Swagger.
-* **Plataforma de contratos de T.I. (SICTI)**: backend .NET 10 con Arquitectura Hexagonal, Clean Architecture y CQRS. Lideré la organización técnica del equipo con GitFlow.
+* **Monitor de workflows n8n** · FullService (equipo de 6): backend Node/Express y frontend Vue. Sesiones con revocación, registro con aprobación y estado "Resuelto" de alertas, con pruebas en Vitest y documentación Swagger.
+* **Plataforma de contratos de T.I. (SICTI)** · prácticas en ESSA: backend .NET 10 con Arquitectura Hexagonal, Clean Architecture y CQRS. Lideré la organización técnica del equipo con GitFlow.
 * **ConstruRenta**: API en Spring Boot con JWT y app móvil en Kotlin.
-* **Automatizaciones con n8n**: bots, integraciones y flujos con IA.
+* **Automatizaciones con n8n** · FullService: integraciones con Siigo, bots de Telegram, scraping y emisión de certificados.
 * Aplico MVC y Arquitectura Hexagonal para entregar soluciones mantenibles.
 
 ## ⭐ Proyectos destacados
