@@ -1,4 +1,4 @@
-# Hola, soy Sebastián 👋
+# Hola, soy Sebastián 
 
 > Desarrollador Fullstack Junior | Backend, APIs & Arquitectura Limpia
 
